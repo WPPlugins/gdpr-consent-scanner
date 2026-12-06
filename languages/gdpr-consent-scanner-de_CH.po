@@ -1,0 +1,850 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: GDPR Consent & Cookie Scanner 1.0.5\n"
+"Report-Msgid-Bugs-To: https://www.josemortellaro.com\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: gdpr-consent-scanner\n"
+
+msgid "Accept all"
+msgstr "Alle akzeptieren"
+
+msgid "Action"
+msgstr "Aktion"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Add row"
+msgstr "Zeile hinzufügen"
+
+msgid "Administration interface preferences."
+msgstr "Einstellungen der Verwaltungsoberfläche."
+
+msgid "After changing the text or the version, also purge the Nginx, Varnish, or Cloudflare cache if it is not connected to WordPress."
+msgstr "Wenn du den Text oder die Version änderst, leere auch den Cache von Nginx, Varnish oder Cloudflare, falls er nicht mit WordPress verbunden ist."
+
+msgid "Aggregate statistics without profiling cookies."
+msgstr "Zusammengefasste Statistiken ohne Profiling-Cookies."
+
+msgid "Aggregate visit statistics."
+msgstr "Zusammengefasste Besuchsstatistiken."
+
+msgid "Alternative shortcode: [gdpr_manage_consent]"
+msgstr "Alternativer Shortcode: [gdpr_manage_consent]"
+
+msgid "Analyzes browsing behavior, including recordings."
+msgstr "Analysiert das Surfverhalten, auch mit Aufzeichnungen."
+
+msgid "Anonymous visitor identifier."
+msgstr "Anonyme Besucherkennung."
+
+msgid "Ask for consent again"
+msgstr "Erneut um Einwilligung bitten"
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Banner enabled"
+msgstr "Banner aktiv"
+
+msgid "Blocking rules"
+msgstr "Blockierregeln"
+
+msgid "Browser identifier."
+msgstr "Browserkennung."
+
+msgid "Cache and performance"
+msgstr "Cache und Leistung"
+
+msgid "Cart and checkout requested by the user."
+msgstr "Warenkorb und Kasse auf Wunsch des Nutzers."
+
+msgid "Catalog saved. Blocking rules are updated."
+msgstr "Katalog gespeichert. Die Blockierregeln sind aktualisiert."
+
+msgid "Categories"
+msgstr "Kategorien"
+
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "Changes saved. If you use a page cache, a purge was requested."
+msgstr "Änderungen gespeichert. Wenn du einen Seitencache verwendest, wurde das Leeren angefordert."
+
+msgid "Chat and messages, with visitor identification."
+msgstr "Chat und Nachrichten, mit Erkennung des Besuchers."
+
+msgid "Chat session."
+msgstr "Chat-Sitzung."
+
+msgid "Checks that the browser accepts cookies."
+msgstr "Prüft, ob der Browser Cookies akzeptiert."
+
+msgid "Confirms that the security check was passed."
+msgstr "Bestätigt, dass die Sicherheitsprüfung bestanden wurde."
+
+msgid "Consent ID"
+msgstr "Einwilligungs-ID"
+
+msgid "Consent lasts 180 days, or until this version changes. Changing it shows the banner again."
+msgstr "Die Einwilligung gilt 180 Tage oder bis diese Version geändert wird. Eine Änderung zeigt das Banner erneut."
+
+msgid "Consent log"
+msgstr "Einwilligungsprotokoll"
+
+msgid "Consent status"
+msgstr "Einwilligungsstatus"
+
+msgid "Container that can load statistics and marketing tags."
+msgstr "Container, der Statistik- und Marketing-Tags laden kann."
+
+msgid "Cookie"
+msgstr "Cookie"
+
+msgid "Cookie Policy"
+msgstr "Cookie-Richtlinie"
+
+msgid "Cookie notice"
+msgstr "Cookie-Hinweis"
+
+msgid "Cookies to drop from HTTP responses"
+msgstr "Cookies, die aus HTTP-Antworten entfernt werden"
+
+msgid "Could not record consent."
+msgstr "Die Einwilligung konnte nicht gespeichert werden."
+
+msgid "Could not save the catalog."
+msgstr "Der Katalog konnte nicht gespeichert werden."
+
+msgid "Customize"
+msgstr "Anpassen"
+
+msgid "Customize consent"
+msgstr "Einwilligung anpassen"
+
+msgid "Delete this row?"
+msgstr "Diese Zeile löschen?"
+
+msgid "Detects cart changes."
+msgstr "Erkennt Änderungen am Warenkorb."
+
+msgid "Detects the first page of the session."
+msgstr "Erkennt die erste Seite der Sitzung."
+
+msgid "Detects whether the visitor restarted the browser."
+msgstr "Erkennt, ob der Besucher den Browser neu gestartet hat."
+
+msgid "Distinguishes automated requests."
+msgstr "Unterscheidet automatische Anfragen."
+
+msgid "Distinguishes automated traffic."
+msgstr "Unterscheidet automatischen Datenverkehr."
+
+msgid "Distinguishes users."
+msgstr "Unterscheidet Nutzer."
+
+msgid "Duration"
+msgstr "Speicherdauer"
+
+msgid "Each consent is one JSON line. The IP address and user agent are stored only as a SHA-256 hash with the WordPress salt."
+msgstr "Jede Einwilligung ist eine JSON-Zeile. IP-Adresse und User-Agent werden nur als SHA-256-Hash mit dem WordPress-Salt gespeichert."
+
+msgid "Each request scans 3 URLs. Known services are classified. The others stay “Uncategorized” and are not blocked until you assign a category."
+msgstr "Jede Anfrage prüft 3 URLs. Bekannte Dienste werden eingeordnet. Die übrigen bleiben „Nicht kategorisiert“ und werden nicht blockiert, bis du eine Kategorie zuweist."
+
+msgid "Estimates bandwidth and remembers player preferences."
+msgstr "Schätzt die Bandbreite und speichert Player-Einstellungen."
+
+msgid "Export CSV"
+msgstr "CSV exportieren"
+
+msgid "Export JSON"
+msgstr "JSON exportieren"
+
+msgid "Extra URLs for this scan only"
+msgstr "Zusätzliche URLs nur für diesen Scan"
+
+msgid "Filter"
+msgstr "Filtern"
+
+msgid "Fixed button at the bottom left"
+msgstr "Feste Schaltfläche unten links"
+
+msgid "Forms, chat, and campaign measurement."
+msgstr "Formulare, Chat und Messung von Kampagnen."
+
+msgid "GDPR Consent & Cookie Scanner"
+msgstr "GDPR Consent & Cookie Scanner"
+
+msgid "GDPR and cookies"
+msgstr "DSGVO und Cookies"
+
+msgid "GDPR consent banner with prior blocking that keeps the page cache anonymous. Visitors accept, reject, or choose by category. A browser recorder classifies cookies and scripts, and consent is logged on the filesystem. No external services."
+msgstr "DSGVO-Einwilligungsbanner mit vorherigem Blockieren, das den Seiten-Cache anonym lässt. Besucher akzeptieren, lehnen ab oder wählen nach Kategorie. Ein Browser-Rekorder ordnet Cookies und Skripte ein, und die Einwilligung wird im Dateisystem protokolliert. Keine externen Dienste."
+
+msgid "Google Tag Manager is classified as marketing because it can also load advertising tags. Move it to Statistics only if the container does not load marketing."
+msgstr "Google Tag Manager ist als Marketing eingeordnet, weil er auch Werbe-Tags laden kann. Verschiebe ihn nur dann nach Statistik, wenn der Container kein Marketing lädt."
+
+msgid "Groups actions for advertising."
+msgstr "Gruppiert Aktionen für Werbung."
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Identifier used by Microsoft services."
+msgstr "Kennung der Microsoft-Dienste."
+
+msgid "Identifies a browser that is not signed in."
+msgstr "Kennzeichnet einen Browser ohne Anmeldung."
+
+msgid "Identifies the browser for advertising."
+msgstr "Kennzeichnet den Browser für Werbung."
+
+msgid "Identifies the browser."
+msgstr "Kennzeichnet den Browser."
+
+msgid "Identifies the first visit."
+msgstr "Kennzeichnet den ersten Besuch."
+
+msgid "Identifies the visitor."
+msgstr "Kennzeichnet den Besucher."
+
+msgid "Iframe"
+msgstr "Iframe"
+
+msgid "Insufficient permissions."
+msgstr "Unzureichende Berechtigungen."
+
+msgid "Invalid action."
+msgstr "Ungültige Aktion."
+
+msgid "Invalid month."
+msgstr "Ungültiger Monat."
+
+msgid "Invalid origin."
+msgstr "Ungültige Herkunft."
+
+msgid "Invalid token."
+msgstr "Ungültiges Token."
+
+msgid "Keeps the session state."
+msgstr "Behält den Sitzungsstatus."
+
+msgid "Keeps the store session."
+msgstr "Behält die Shop-Sitzung."
+
+msgid "Keeps the user signed in."
+msgstr "Hält die Anmeldung aufrecht."
+
+msgid "Less than an hour"
+msgstr "Weniger als eine Stunde"
+
+msgid "Limits how often requests are sent."
+msgstr "Begrenzt, wie oft Anfragen gesendet werden."
+
+msgid "Links ad clicks."
+msgstr "Verknüpft Klicks auf Anzeigen."
+
+msgid "Links page views in one session."
+msgstr "Verknüpft Seitenaufrufe einer Sitzung."
+
+msgid "Links visits to the same user."
+msgstr "Verknüpft Besuche desselben Nutzers."
+
+msgid "List unavailable. You can still choose the categories."
+msgstr "Liste nicht verfügbar. Du kannst die Kategorien trotzdem auswählen."
+
+msgid "Loading list…"
+msgstr "Liste wird geladen…"
+
+msgid "Log is unavailable."
+msgstr "Das Protokoll ist nicht verfügbar."
+
+msgid "Manage consent"
+msgstr "Einwilligung verwalten"
+
+msgid "Marketing"
+msgstr "Marketing"
+
+msgid "Measure visits and how the site is used, in aggregate."
+msgstr "Messen Besuche und die Nutzung der Website in zusammengefasster Form."
+
+msgid "Measures LinkedIn ad conversions."
+msgstr "Misst Conversions von LinkedIn-Anzeigen."
+
+msgid "Measures Microsoft ad conversions."
+msgstr "Misst Conversions von Microsoft-Anzeigen."
+
+msgid "Measures Pinterest ad conversions."
+msgstr "Misst Conversions von Pinterest-Anzeigen."
+
+msgid "Measures ad conversions on X."
+msgstr "Misst Anzeigen-Conversions auf X."
+
+msgid "Measures advertising conversions."
+msgstr "Misst Werbe-Conversions."
+
+msgid "Measures conversions and builds advertising audiences."
+msgstr "Misst Conversions und bildet Werbezielgruppen."
+
+msgid "Measures conversions and can personalize ads."
+msgstr "Misst Conversions und kann Anzeigen personalisieren."
+
+msgid "Measures conversions and personalizes TikTok ads."
+msgstr "Misst Conversions und personalisiert TikTok-Anzeigen."
+
+msgid "Measures visits, traffic sources, and how the site is used."
+msgstr "Misst Besuche, die Herkunft des Traffics und die Nutzung der Website."
+
+msgid "Microsoft identifier."
+msgstr "Microsoft-Kennung."
+
+msgid "Month"
+msgstr "Monat"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Necessary"
+msgstr "Notwendig"
+
+msgid "Newer"
+msgstr "Neuere"
+
+msgid "No URLs to scan."
+msgstr "Keine URLs zum Prüfen."
+
+msgid "No consents in this month."
+msgstr "Keine Einwilligungen in diesem Monat."
+
+msgid "No cookie or service is classified in this category."
+msgstr "In dieser Kategorie ist kein Cookie und kein Dienst eingeordnet."
+
+msgid "No items. Run a scan or add one."
+msgstr "Keine Einträge. Starte einen Scan oder füge einen hinzu."
+
+msgid "No scan is in progress."
+msgstr "Es läuft kein Scan."
+
+msgid "Non-essential cookies stay off because JavaScript is not available."
+msgstr "Nicht erforderliche Cookies bleiben deaktiviert, weil JavaScript nicht verfügbar ist."
+
+msgid "Older"
+msgstr "Ältere"
+
+msgid "One URL per line, on this domain only. The scanner also adds the home page, pages, posts, and WooCommerce pages when they exist."
+msgstr "Eine URL pro Zeile, nur von dieser Domain. Der Scan fügt selbst die Startseite, Seiten, Beiträge und, falls vorhanden, WooCommerce-Seiten hinzu."
+
+msgid "One name per line. A trailing asterisk is a prefix. WordPress, WooCommerce, and the technical consent cookie are never removed."
+msgstr "Ein Name pro Zeile. Ein Stern am Ende ist ein Präfix. Cookies von WordPress, WooCommerce und das technische Einwilligungs-Cookie werden nie entfernt."
+
+msgid "One signature per line. They are compared only with scripts, iframes, pixels, and preconnect hints, not with the page text. Saving the classification adds signatures from enabled services. Remove one here if it blocks something necessary."
+msgstr "Eine Signatur pro Zeile. Sie werden nur mit Skripten, Iframes, Pixeln und Preconnect-Hinweisen verglichen, nicht mit dem Seitentext. Beim Speichern der Klassifizierung werden Signaturen aktivierter Dienste hinzugefügt. Entferne hier eine Signatur, wenn sie etwas Notwendiges blockiert."
+
+msgid "Only links, bold, and italic are allowed. The three buttons stay equal: Accept all, Reject all, and Customize."
+msgstr "Erlaubt sind nur Links, Fett und Kursiv. Die drei Schaltflächen bleiben gleichwertig: Alle akzeptieren, Alle ablehnen und Anpassen."
+
+msgid "Page"
+msgstr "Seite"
+
+msgid "Patterns / cookies"
+msgstr "Muster / Cookies"
+
+msgid "Click selector"
+msgstr "Klick-Selektor"
+
+msgid "A CSS selector such as .newsletter, or a descendant selector such as .video-wrapper .video. A visitor who clicks the matched element while this category is off is told that it may not work, and can review the preferences. Nothing is shown if the category is already on, or if the row is inactive, necessary, uncategorized, or has no pattern and no cookie."
+msgstr "Ein CSS-Selektor wie .newsletter oder ein Nachfahren-Selektor wie .video-wrapper .video. Wer das gefundene Element anklickt, während diese Kategorie aus ist, erfährt, dass es möglicherweise nicht funktioniert, und kann die Einstellungen prüfen. Es erscheint nichts, wenn die Kategorie schon aktiv ist oder die Zeile inaktiv, notwendig oder nicht kategorisiert ist oder weder Muster noch Cookie hat."
+
+msgid "What you clicked may not work because a script or cookie for %1$s is blocked. Cookies and services turned off: %2$s."
+msgstr "Was du angeklickt hast, funktioniert möglicherweise nicht, weil ein Skript oder ein Cookie von %1$s blockiert ist. Deaktivierte Cookies und Dienste: %2$s."
+
+msgid "Review preferences"
+msgstr "Einstellungen prüfen"
+
+msgid "Not loaded"
+msgstr "Nicht geladen"
+
+msgid "A CSS selector for the element that stays empty when this iframe is blocked, such as .video, .video-wrapper .video, or .video-wrapper iframe. The same kind of notice appears inside it, naming the category that is off. Nothing is shown when the category is on, or when the row has no script pattern."
+msgstr "Ein CSS-Selektor für das Element, das leer bleibt, wenn dieses Iframe blockiert ist, zum Beispiel .video, .video-wrapper .video oder .video-wrapper iframe. Darin erscheint derselbe Hinweis und nennt die Kategorie, die aus ist. Es erscheint nichts, wenn die Kategorie aktiv ist oder die Zeile kein Skriptmuster hat."
+
+msgid "This content is not loaded because a script or cookie for %1$s is blocked. Cookies and services turned off: %2$s."
+msgstr "Dieser Inhalt wird nicht geladen, weil ein Skript oder ein Cookie von %1$s blockiert ist. Deaktivierte Cookies und Dienste: %2$s."
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Payment fraud prevention."
+msgstr "Verhindert Betrug bei der Zahlung."
+
+msgid "Payment session."
+msgstr "Zahlungssitzung."
+
+msgid "Performance and visit statistics."
+msgstr "Leistungs- und Besuchsstatistiken."
+
+msgid "Personalizes embedded content."
+msgstr "Personalisiert eingebettete Inhalte."
+
+msgid "Pixel"
+msgstr "Pixel"
+
+msgid "Player identifier."
+msgstr "Player-Kennung."
+
+msgid "Player session identifier."
+msgstr "Player-Sitzungskennung."
+
+msgid "Policy"
+msgstr "Richtlinie"
+
+msgid "Policy version"
+msgstr "Richtlinienversion"
+
+msgid "Preferences"
+msgstr "Präferenzen"
+
+msgid "Privacy Policy"
+msgstr "Datenschutzerklärung"
+
+msgid "Private-area login, comments, and administration preferences."
+msgstr "Anmeldung im geschützten Bereich, Kommentare und Einstellungen der Verwaltung."
+
+msgid "Processes the payment requested by the user."
+msgstr "Führt die vom Nutzer angeforderte Zahlung aus."
+
+msgid "Protects forms from spam. Ask for consent when it is not strictly necessary for the service the user requested."
+msgstr "Schützt Formulare vor Spam. Hole eine Einwilligung ein, wenn der Schutz für den angeforderten Dienst nicht unbedingt erforderlich ist."
+
+msgid "Protects the private area."
+msgstr "Schützt den nicht öffentlichen Bereich."
+
+msgid "Protects the site from abusive traffic."
+msgstr "Schützt die Website vor missbräuchlichem Datenverkehr."
+
+msgid "Provider"
+msgstr "Anbieter"
+
+msgid "Public access"
+msgstr "Öffentlicher Zugriff"
+
+msgid "Purpose"
+msgstr "Zweck"
+
+msgid "Records in aggregate how the site is used."
+msgstr "Erfasst zusammengefasst, wie die Website genutzt wird."
+
+msgid "Redirected outside the domain."
+msgstr "Weiterleitung außerhalb der Domain."
+
+msgid "Reject all"
+msgstr "Alle ablehnen"
+
+msgid "Reject non-essential cookies and close"
+msgstr "Nicht erforderliche Cookies ablehnen und schließen"
+
+msgid "Remember optional choices, such as language or player settings, that are not essential."
+msgstr "Speichern optionale Auswahlen, etwa Sprache oder Player-Einstellungen, die nicht erforderlich sind."
+
+msgid "Remembers comment details."
+msgstr "Speichert Angaben zum Kommentar."
+
+msgid "Remembers preferences and protects Google services."
+msgstr "Speichert Einstellungen und schützt Google-Dienste."
+
+msgid "Remembers that the cart contains products."
+msgstr "Merkt sich, dass der Warenkorb Produkte enthält."
+
+msgid "Remembers the cookie choice."
+msgstr "Speichert die Cookie-Auswahl."
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Request is too large."
+msgstr "Die Anfrage ist zu groß."
+
+msgid "Required to run the site, remember this choice, and protect forms. Always on."
+msgstr "Erforderlich, damit die Website funktioniert, diese Auswahl gespeichert wird und Formulare geschützt werden. Immer aktiv."
+
+msgid "Revoke"
+msgstr "Widerrufen"
+
+msgid "Save choices"
+msgstr "Auswahl speichern"
+
+msgid "Save classification"
+msgstr "Klassifizierung speichern"
+
+msgid "Save rules"
+msgstr "Regeln speichern"
+
+msgid "Save settings"
+msgstr "Einstellungen speichern"
+
+msgid "Scan complete."
+msgstr "Scan abgeschlossen."
+
+msgid "Scan in progress…"
+msgstr "Scan läuft…"
+
+msgid "Scanner"
+msgstr "Scan"
+
+msgid "Script"
+msgstr "Skript"
+
+msgid "Session"
+msgstr "Sitzung"
+
+msgid "Session identifier."
+msgstr "Sitzungskennung."
+
+msgid "Session or 1 year"
+msgstr "Sitzung oder 1 Jahr"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Show the banner and apply prior blocking"
+msgstr "Banner anzeigen und vorher blockieren"
+
+msgid "Shows and measures ads."
+msgstr "Zeigt Anzeigen und misst sie."
+
+msgid "Shows embedded Instagram content."
+msgstr "Zeigt eingebettete Instagram-Inhalte."
+
+msgid "Shows embedded audio players."
+msgstr "Zeigt eingebettete Audio-Player."
+
+msgid "Shows embedded maps and can set third-party cookies."
+msgstr "Zeigt eingebettete Karten und kann Cookies von Drittanbietern setzen."
+
+msgid "Shows embedded videos and can track viewing."
+msgstr "Zeigt eingebettete Videos und kann das Ansehen erfassen."
+
+msgid "Site"
+msgstr "Website"
+
+msgid "Start scan"
+msgstr "Scan starten"
+
+msgid "Browser recorder"
+msgstr "Browser-Aufzeichnung"
+
+msgid "The scan reads the HTML on the server. It does not see cookies or scripts that the browser creates after the page loads. Start the recorder, browse the site, then stop it. Only cookie names and script addresses are stored, never cookie values. It stops by itself after 20 minutes."
+msgstr "Der Scan liest das HTML auf dem Server. Er sieht keine Cookies und keine Skripte, die der Browser erst nach dem Laden der Seite erzeugt. Starte die Aufzeichnung, besuche die Website und beende sie dann. Gespeichert werden nur Cookie-Namen und Skriptadressen, nie die Cookie-Werte. Sie endet von selbst nach 20 Minuten."
+
+msgid "This browser only"
+msgstr "Nur dieser Browser"
+
+msgid "The administrator who presses Start recording."
+msgstr "Die Person mit Administratorrechten, die auf Aufzeichnung starten drückt."
+
+msgid "Browsers on this IP address"
+msgstr "Browser mit dieser IP-Adresse"
+
+msgid "Every browser that reaches the site from the IP address you have right now."
+msgstr "Jeder Browser, der die Website von der IP-Adresse aus erreicht, die du gerade hast."
+
+msgid "Any browser that visits the site"
+msgstr "Jeder Browser, der die Website besucht"
+
+msgid "Every browser that opens the site is included. Stop the recorder as soon as the rows you need are in the table."
+msgstr "Eingeschlossen ist jeder Browser, der die Website öffnet. Beende die Aufzeichnung, sobald die benötigten Zeilen in der Tabelle stehen."
+
+msgid "Start recording"
+msgstr "Aufzeichnung starten"
+
+msgid "Stop recording"
+msgstr "Aufzeichnung beenden"
+
+msgid "Unknown recording scope."
+msgstr "Unbekannter Aufzeichnungsbereich."
+
+msgid "Recording stopped."
+msgstr "Aufzeichnung beendet."
+
+msgid "This browser"
+msgstr "Dieser Browser"
+
+msgid "This IP address"
+msgstr "Diese IP-Adresse"
+
+msgid "Any visitor"
+msgstr "Beliebiger Besucher"
+
+msgid "Recording is on (%1$s). Items found: %2$d. It stops at %3$s."
+msgstr "Die Aufzeichnung ist aktiv (%1$s). Gefundene Einträge: %2$d. Sie endet um %3$s."
+
+msgid "Recording is off. Items found: %d. Save the classification to keep them."
+msgstr "Die Aufzeichnung ist aus. Gefundene Einträge: %d. Speichere die Klassifizierung, um sie zu behalten."
+
+msgid "Recording is off."
+msgstr "Die Aufzeichnung ist aus."
+
+msgid "Statistics"
+msgstr "Statistik"
+
+msgid "Stores an ad click."
+msgstr "Speichert einen Klick auf eine Anzeige."
+
+msgid "Stores campaign information."
+msgstr "Speichert Angaben zur Kampagne."
+
+msgid "Stores the allowed categories."
+msgstr "Speichert die zugelassenen Kategorien."
+
+msgid "Syncs advertising IDs."
+msgstr "Gleicht Werbe-IDs ab."
+
+msgid "Syncs statistics."
+msgstr "Gleicht Statistikdaten ab."
+
+msgid "Technical site cookie."
+msgstr "Technisches Cookie der Website."
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Text size"
+msgstr "Textgröße"
+
+msgid "Title and message use this size."
+msgstr "Titel und Mitteilung verwenden diese Größe."
+
+msgid "The banner reads the choice in the browser. The cached page is always the same and is not excluded from the cache. Non-essential scripts start only after consent, without a reload, unless a previously accepted category is revoked."
+msgstr "Das Banner liest die Auswahl im Browser. Die gecachte Seite bleibt immer dieselbe und wird nicht vom Cache ausgenommen. Nicht erforderliche Skripte starten erst nach der Einwilligung, ohne die Seite neu zu laden, außer eine zuvor akzeptierte Kategorie wird widerrufen."
+
+msgid "The folder contains .htaccess (Apache 2.2 and 2.4), web.config, and index.php. WordPress returns 403 if a request still reaches the application. On Nginx add:"
+msgstr "Der Ordner enthält .htaccess (Apache 2.2 und 2.4), web.config und index.php. WordPress antwortet mit 403, wenn eine Anfrage die Anwendung trotzdem erreicht. Für Nginx füge hinzu:"
+
+msgid "The log folder is not writable. Check the permissions of wp-content/uploads."
+msgstr "Der Protokollordner ist nicht beschreibbar. Prüfe die Berechtigungen von wp-content/uploads."
+
+msgid "The operation failed."
+msgstr "Der Vorgang ist fehlgeschlagen."
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Too many items."
+msgstr "Zu viele Einträge."
+
+msgid "Too many requests."
+msgstr "Zu viele Anfragen."
+
+msgid "Tracks the session."
+msgstr "Verfolgt die Sitzung."
+
+msgid "Turn on only the categories you want to allow. Necessary cookies stay on so the site can work and remember your choice."
+msgstr "Aktiviere nur die Kategorien, die du zulassen möchtest. Notwendige Cookies bleiben aktiv, damit die Website funktioniert und deine Auswahl gespeichert wird."
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "URLs to scan"
+msgstr "Zu prüfende URLs"
+
+msgid "UTC date"
+msgstr "UTC-Datum"
+
+msgid "Uncategorized"
+msgstr "Nicht kategorisiert"
+
+msgid "Uninstalling the plugin removes the options but leaves the logs on the filesystem. They are the record of consent."
+msgstr "Beim Deinstallieren des Plugins werden die Optionen entfernt, die Protokolle bleiben im Dateisystem. Sie sind der Nachweis der Einwilligung."
+
+msgid "Up to 2 years"
+msgstr "Bis zu 2 Jahre"
+
+msgid "Used for embedded content, advertising, and profiling, including by third parties."
+msgstr "Dienen eingebetteten Inhalten, Werbung und Profilbildung, auch durch Dritte."
+
+msgid "User identifier."
+msgstr "Nutzerkennung."
+
+msgid "Visit session."
+msgstr "Besuchssitzung."
+
+msgid "Visit statistics, including on a self-hosted instance."
+msgstr "Besuchsstatistiken, auch auf einer selbst gehosteten Instanz."
+
+msgid "Visitor identifier."
+msgstr "Besucherkennung."
+
+msgid "We use necessary cookies to run the site. With your consent we may also use preference, statistics, and marketing cookies, including from third parties. You can accept all, reject non-essential cookies, or choose by category. Rejecting is as easy as accepting, and you can change your mind at any time."
+msgstr "Wir verwenden notwendige Cookies, damit die Website funktioniert. Mit deiner Einwilligung können wir außerdem Cookies für Präferenzen, Statistik und Marketing verwenden, auch von Drittanbietern. Du kannst alle akzeptieren, nicht erforderliche Cookies ablehnen oder nach Kategorien auswählen. Ablehnen ist genauso einfach wie Akzeptieren, und du kannst deine Entscheidung jederzeit ändern."
+
+msgid "Colors"
+msgstr "Farben"
+
+msgid "Custom colors"
+msgstr "Eigene Farben"
+
+msgid "Background"
+msgstr "Hintergrund"
+
+msgid "Background and text of the banner box and of the notice shown when JavaScript is off. The close button uses these two colors swapped."
+msgstr "Hintergrund und Text des Bannerfelds und des Hinweises, der erscheint, wenn JavaScript aus ist. Die Schaltfläche zum Schließen verwendet diese beiden Farben vertauscht."
+
+msgid "Blue"
+msgstr "Blau"
+
+msgid "Color format"
+msgstr "Farbformat"
+
+msgid "Green"
+msgstr "Grün"
+
+msgid "Hex"
+msgstr "Hex"
+
+msgid "Hue"
+msgstr "Farbton"
+
+msgid "RGB"
+msgstr "RGB"
+
+msgid "Red"
+msgstr "Rot"
+
+msgid "Each row is one service found by the scan or added by hand. Saving the classification updates the banner list and the blocking rules."
+msgstr "Jede Zeile ist ein Dienst, den der Scan gefunden hat oder den du von Hand hinzugefügt hast. Das Speichern der Klassifizierung aktualisiert die Liste im Banner und die Blockierregeln."
+
+msgid "Checked rows appear in the banner. Preferences, Statistics, and Marketing are also blocked until the visitor allows that category. Necessary stays on. Uncategorized stays out of the banner and is not blocked. An unchecked row is left out of both."
+msgstr "Ausgewählte Zeilen erscheinen im Banner. Präferenzen, Statistik und Marketing werden außerdem blockiert, bis der Besucher diese Kategorie zulässt. Notwendig bleibt aktiv. Nicht kategorisiert bleibt außerhalb des Banners und wird nicht blockiert. Eine nicht ausgewählte Zeile bleibt bei beidem außen vor."
+
+msgid "Name shown in the banner. The text under it lists pages where the scan found the service."
+msgstr "Name im Banner. Der Text darunter listet die Seiten, auf denen der Scan den Dienst gefunden hat."
+
+msgid "What was found: a script, an iframe, a cookie, or a pixel."
+msgstr "Was gefunden wurde: ein Skript, ein Iframe, ein Cookie oder ein Pixel."
+
+msgid "Who provides the service. Shown in the banner."
+msgstr "Wer den Dienst bereitstellt. Erscheint im Banner."
+
+msgid "Group offered in the banner. Necessary is always on. Preferences, Statistics, and Marketing wait for consent. Uncategorized is ignored until you choose a group."
+msgstr "Gruppe im Banner. Notwendig ist immer aktiv. Präferenzen, Statistik und Marketing warten auf die Einwilligung. Nicht kategorisiert wird ignoriert, bis du eine Gruppe wählst."
+
+msgid "How long the cookie lasts, shown in the banner. Write it in English, for example “2 years” or “Session”."
+msgstr "Wie lange das Cookie gespeichert bleibt, angezeigt im Banner. Schreibe es auf Englisch, zum Beispiel „2 years“ oder „Session“."
+
+msgid "Why the service is used, shown in the banner. Write it in English."
+msgstr "Wozu der Dienst dient, angezeigt im Banner. Schreibe es auf Englisch."
+
+msgid "The first box takes one signature per line. Signatures are compared with scripts, iframes, pixels, and preconnect hints, not with the page text. The second box takes one cookie name per line. A trailing asterisk is a prefix."
+msgstr "Das erste Feld nimmt eine Signatur pro Zeile. Signaturen werden mit Skripten, Iframes, Pixeln und Preconnect-Hinweisen verglichen, nicht mit dem Seitentext. Das zweite Feld nimmt einen Cookie-Namen pro Zeile. Ein Stern am Ende ist ein Präfix."
+
+msgid "Example. The scan finds Google Analytics on the home page and fills one row like this:"
+msgstr "Beispiel. Der Scan findet Google Analytics auf der Startseite und füllt eine Zeile so:"
+
+msgid "checked"
+msgstr "ausgewählt"
+
+msgid "Google Analytics. The home page is listed underneath, because the scan found it there."
+msgstr "Google Analytics. Darunter steht die Startseite, weil der Scan es dort gefunden hat."
+
+msgid "First box: google-analytics.com. Second box: _ga"
+msgstr "Erstes Feld: google-analytics.com. Zweites Feld: _ga"
+
+msgid "After Save classification, the visitor sees Google Analytics inside Statistics, with duration “2 years” and the purpose above. google-analytics.com and the cookie _ga stay off until the visitor turns Statistics on."
+msgstr "Nach Klassifizierung speichern sieht der Besucher Google Analytics unter Statistik, mit der Speicherdauer „2 years“ und dem Zweck oben. google-analytics.com und das Cookie _ga bleiben aus, bis der Besucher Statistik aktiviert."
+
+msgid "If you clear Active and save, Google Analytics leaves the banner and the script is allowed to run."
+msgstr "Wenn du Aktiv abwählst und speicherst, verschwindet Google Analytics aus dem Banner und das Skript darf laufen."
+
+msgid "If you set Category to Uncategorized and save, the row stays in this table only. The visitor does not see it, and the script runs."
+msgstr "Wenn du die Kategorie auf Nicht kategorisiert setzt und speicherst, bleibt die Zeile nur in dieser Tabelle. Der Besucher sieht sie nicht, und das Skript läuft."
+
+msgid "Cookies and services"
+msgstr "Cookies und Dienste"
+
+msgid "Books an appointment."
+msgstr "Bucht einen Termin."
+
+msgid "Collects popup signups and can measure campaigns."
+msgstr "Sammelt Anmeldungen über Pop-ups und kann Kampagnen messen."
+
+msgid "Delivers push notifications."
+msgstr "Sendet Push-Benachrichtigungen."
+
+msgid "Hosts a video and can track viewing."
+msgstr "Stellt ein Video bereit und kann das Ansehen erfassen."
+
+msgid "Measures affiliate referrals."
+msgstr "Misst Affiliate-Vermittlungen."
+
+msgid "Plays embedded audio and can track listening."
+msgstr "Spielt eingebettetes Audio ab und kann das Hören erfassen."
+
+msgid "Reports JavaScript errors."
+msgstr "Meldet JavaScript-Fehler."
+
+msgid "Reports browser performance."
+msgstr "Meldet die Leistung des Browsers."
+
+msgid "Routes tags to statistics and marketing tools."
+msgstr "Leitet Tags an Statistik- und Marketing-Werkzeuge weiter."
+
+msgid "Runs an A/B test and measures which version is used."
+msgstr "Führt einen A/B-Test aus und misst, welche Version verwendet wird."
+
+msgid "Searches the site and can remember the query."
+msgstr "Durchsucht die Website und kann die Suchanfrage speichern."
+
+msgid "Sends newsletter signups and can measure campaigns."
+msgstr "Sendet Newsletter-Anmeldungen und kann Kampagnen messen."
+
+msgid "Shows a chat widget and can identify the visitor."
+msgstr "Zeigt ein Chat-Widget und kann den Besucher erkennen."
+
+msgid "Shows a form hosted by a third party."
+msgstr "Zeigt ein Formular, das ein Dritter bereitstellt."
+
+msgid "Shows a shop widget and can measure visits."
+msgstr "Zeigt ein Shop-Widget und kann Besuche messen."
+
+msgid "Shows advertising recommendations."
+msgstr "Zeigt Werbeempfehlungen."
+
+msgid "Shows embedded social content."
+msgstr "Zeigt eingebettete Social-Media-Inhalte."
+
+msgid "Shows product reviews and can track the visitor."
+msgstr "Zeigt Produktbewertungen und kann den Besucher erfassen."
+
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d Minute"
+msgstr[1] "%d Minuten"
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d Stunde"
+msgstr[1] "%d Stunden"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d Tag"
+msgstr[1] "%d Tage"
+
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d Woche"
+msgstr[1] "%d Wochen"
+
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "%d Monat"
+msgstr[1] "%d Monate"
+
+msgid "%d year"
+msgid_plural "%d years"
+msgstr[0] "%d Jahr"
+msgstr[1] "%d Jahre"

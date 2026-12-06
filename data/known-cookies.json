@@ -1,0 +1,2717 @@
+{
+  "services": [
+    {
+      "id": "google-analytics-4",
+      "name": "Google Analytics",
+      "provider": "Google Ireland Limited",
+      "category": "analytics",
+      "duration": "2 years",
+      "purpose": "Measures visits, traffic sources, and how the site is used.",
+      "type": "script",
+      "patterns": [
+        "google-analytics.com",
+        "googleanalytics.com",
+        "gtag("
+      ],
+      "cookies": [
+        {
+          "name": "_ga",
+          "duration": "2 years",
+          "purpose": "Distinguishes users."
+        },
+        {
+          "name": "_ga_*",
+          "duration": "2 years",
+          "purpose": "Keeps the session state."
+        },
+        {
+          "name": "_gid",
+          "duration": "24 hours",
+          "purpose": "Distinguishes users."
+        },
+        {
+          "name": "_gat",
+          "duration": "1 minute",
+          "purpose": "Limits how often requests are sent."
+        },
+        {
+          "name": "_gat_*",
+          "duration": "1 minute",
+          "purpose": "Limits how often requests are sent."
+        }
+      ]
+    },
+    {
+      "id": "google-tag-manager",
+      "name": "Google Tag Manager",
+      "provider": "Google Ireland Limited",
+      "category": "marketing",
+      "duration": "Session",
+      "purpose": "Container that can load statistics and marketing tags.",
+      "type": "script",
+      "patterns": [
+        "googletagmanager.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "google-ads",
+      "name": "Google Ads",
+      "provider": "Google Ireland Limited",
+      "category": "marketing",
+      "duration": "90 days",
+      "purpose": "Measures conversions and can personalize ads.",
+      "type": "script",
+      "patterns": [
+        "googleadservices.com",
+        "googlesyndication.com",
+        "google.com/pagead",
+        "doubleclick.net"
+      ],
+      "cookies": [
+        {
+          "name": "_gcl_au",
+          "duration": "90 days",
+          "purpose": "Measures advertising conversions."
+        },
+        {
+          "name": "_gcl_aw",
+          "duration": "90 days",
+          "purpose": "Links ad clicks."
+        },
+        {
+          "name": "_gac_*",
+          "duration": "90 days",
+          "purpose": "Stores campaign information."
+        },
+        {
+          "name": "IDE",
+          "duration": "13 months",
+          "purpose": "Identifies the browser for advertising."
+        },
+        {
+          "name": "DSID",
+          "duration": "2 weeks",
+          "purpose": "Identifies the browser for advertising."
+        }
+      ]
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "provider": "Google Ireland Limited",
+      "category": "marketing",
+      "duration": "Up to 2 years",
+      "purpose": "Shows embedded videos and can track viewing.",
+      "type": "iframe",
+      "patterns": [
+        "youtube.com/embed",
+        "youtube-nocookie.com/embed",
+        "youtube.com/iframe_api"
+      ],
+      "cookies": [
+        {
+          "name": "VISITOR_INFO1_LIVE",
+          "duration": "6 months",
+          "purpose": "Estimates bandwidth and remembers player preferences."
+        },
+        {
+          "name": "YSC",
+          "duration": "Session",
+          "purpose": "Player session identifier."
+        }
+      ]
+    },
+    {
+      "id": "google-maps",
+      "name": "Google Maps",
+      "provider": "Google Ireland Limited",
+      "category": "marketing",
+      "duration": "6 months",
+      "purpose": "Shows embedded maps and can set third-party cookies.",
+      "type": "iframe",
+      "patterns": [
+        "google.com/maps",
+        "maps.googleapis.com",
+        "maps.google."
+      ],
+      "cookies": [
+        {
+          "name": "NID",
+          "duration": "6 months",
+          "purpose": "Remembers preferences and protects Google services."
+        }
+      ]
+    },
+    {
+      "id": "meta-pixel",
+      "name": "Meta Pixel",
+      "provider": "Meta Platforms Ireland Limited",
+      "category": "marketing",
+      "duration": "3 months",
+      "purpose": "Measures conversions and builds advertising audiences.",
+      "type": "script",
+      "patterns": [
+        "connect.facebook.net",
+        "fbevents.js",
+        "facebook.com/tr",
+        "fbq("
+      ],
+      "cookies": [
+        {
+          "name": "_fbp",
+          "duration": "3 months",
+          "purpose": "Identifies the browser for advertising."
+        },
+        {
+          "name": "_fbc",
+          "duration": "3 months",
+          "purpose": "Stores an ad click."
+        },
+        {
+          "name": "fr",
+          "duration": "3 months",
+          "purpose": "Shows and measures ads."
+        }
+      ]
+    },
+    {
+      "id": "microsoft-clarity",
+      "name": "Microsoft Clarity",
+      "provider": "Microsoft Corporation",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Records in aggregate how the site is used.",
+      "type": "script",
+      "patterns": [
+        "clarity.ms",
+        "clarity("
+      ],
+      "cookies": [
+        {
+          "name": "_clck",
+          "duration": "1 year",
+          "purpose": "User identifier."
+        },
+        {
+          "name": "_clsk",
+          "duration": "1 day",
+          "purpose": "Links page views in one session."
+        },
+        {
+          "name": "CLID",
+          "duration": "1 year",
+          "purpose": "Identifies the first visit."
+        },
+        {
+          "name": "MUID",
+          "duration": "1 year",
+          "purpose": "Identifier used by Microsoft services."
+        }
+      ]
+    },
+    {
+      "id": "hotjar",
+      "name": "Hotjar",
+      "provider": "Hotjar Ltd",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Analyzes browsing behavior, including recordings.",
+      "type": "script",
+      "patterns": [
+        "hotjar.com",
+        "hotjar.io",
+        "static.hotjar.com",
+        "script.hotjar.com",
+        "_hjsettings"
+      ],
+      "cookies": [
+        {
+          "name": "_hjSessionUser_*",
+          "duration": "1 year",
+          "purpose": "User identifier."
+        },
+        {
+          "name": "_hjSession_*",
+          "duration": "30 minutes",
+          "purpose": "Session identifier."
+        },
+        {
+          "name": "_hjAbsoluteSessionInProgress",
+          "duration": "30 minutes",
+          "purpose": "Detects the first page of the session."
+        }
+      ]
+    },
+    {
+      "id": "matomo",
+      "name": "Matomo",
+      "provider": "Matomo",
+      "category": "analytics",
+      "duration": "13 months",
+      "purpose": "Visit statistics, including on a self-hosted instance.",
+      "type": "script",
+      "patterns": [
+        "matomo.js",
+        "matomo.php",
+        "_paq.push"
+      ],
+      "cookies": [
+        {
+          "name": "_pk_id.*",
+          "duration": "13 months",
+          "purpose": "Visitor identifier."
+        },
+        {
+          "name": "_pk_ses.*",
+          "duration": "30 minutes",
+          "purpose": "Visit session."
+        }
+      ]
+    },
+    {
+      "id": "plausible",
+      "name": "Plausible",
+      "provider": "Plausible Insights",
+      "category": "analytics",
+      "duration": "Session",
+      "purpose": "Aggregate statistics without profiling cookies.",
+      "type": "script",
+      "patterns": [
+        "plausible.io"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "fathom",
+      "name": "Fathom",
+      "provider": "Fathom Analytics",
+      "category": "analytics",
+      "duration": "Session",
+      "purpose": "Aggregate visit statistics.",
+      "type": "script",
+      "patterns": [
+        "usefathom.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "cloudflare-analytics",
+      "name": "Cloudflare Web Analytics",
+      "provider": "Cloudflare, Inc.",
+      "category": "analytics",
+      "duration": "Session",
+      "purpose": "Performance and visit statistics.",
+      "type": "script",
+      "patterns": [
+        "cloudflareinsights.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "vimeo",
+      "name": "Vimeo",
+      "provider": "Vimeo.com, Inc.",
+      "category": "marketing",
+      "duration": "2 years",
+      "purpose": "Shows embedded videos and can track viewing.",
+      "type": "iframe",
+      "patterns": [
+        "player.vimeo.com"
+      ],
+      "cookies": [
+        {
+          "name": "vuid",
+          "duration": "2 years",
+          "purpose": "Player identifier."
+        }
+      ]
+    },
+    {
+      "id": "linkedin-insight",
+      "name": "LinkedIn Insight",
+      "provider": "LinkedIn Ireland Unlimited",
+      "category": "marketing",
+      "duration": "3 months",
+      "purpose": "Measures LinkedIn ad conversions.",
+      "type": "script",
+      "patterns": [
+        "snap.licdn.com",
+        "ads.linkedin.com",
+        "licdn.com/li.lms"
+      ],
+      "cookies": [
+        {
+          "name": "li_sugr",
+          "duration": "3 months",
+          "purpose": "Browser identifier."
+        },
+        {
+          "name": "bcookie",
+          "duration": "1 year",
+          "purpose": "Browser identifier."
+        },
+        {
+          "name": "UserMatchHistory",
+          "duration": "30 days",
+          "purpose": "Syncs advertising IDs."
+        },
+        {
+          "name": "AnalyticsSyncHistory",
+          "duration": "30 days",
+          "purpose": "Syncs statistics."
+        }
+      ]
+    },
+    {
+      "id": "tiktok-pixel",
+      "name": "TikTok Pixel",
+      "provider": "TikTok Technology Limited",
+      "category": "marketing",
+      "duration": "13 months",
+      "purpose": "Measures conversions and personalizes TikTok ads.",
+      "type": "script",
+      "patterns": [
+        "analytics.tiktok.com",
+        "tiktok.com/i18n/pixel",
+        "ttq.load"
+      ],
+      "cookies": [
+        {
+          "name": "_ttp",
+          "duration": "13 months",
+          "purpose": "Identifies the browser."
+        }
+      ]
+    },
+    {
+      "id": "pinterest-tag",
+      "name": "Pinterest Tag",
+      "provider": "Pinterest Europe Ltd",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Measures Pinterest ad conversions.",
+      "type": "script",
+      "patterns": [
+        "pintrk(",
+        "ct.pinterest.com",
+        "s.pinimg.com/ct"
+      ],
+      "cookies": [
+        {
+          "name": "_pin_unauth",
+          "duration": "1 year",
+          "purpose": "Identifies a browser that is not signed in."
+        },
+        {
+          "name": "_pinterest_ct_ua",
+          "duration": "1 year",
+          "purpose": "Groups actions for advertising."
+        }
+      ]
+    },
+    {
+      "id": "x-ads",
+      "name": "X Ads",
+      "provider": "X Corp.",
+      "category": "marketing",
+      "duration": "2 years",
+      "purpose": "Measures ad conversions on X.",
+      "type": "script",
+      "patterns": [
+        "static.ads-twitter.com",
+        "platform.twitter.com",
+        "platform.x.com",
+        "syndication.twitter.com"
+      ],
+      "cookies": [
+        {
+          "name": "personalization_id",
+          "duration": "2 years",
+          "purpose": "Personalizes embedded content."
+        }
+      ]
+    },
+    {
+      "id": "hubspot",
+      "name": "HubSpot",
+      "provider": "HubSpot Ireland Limited",
+      "category": "marketing",
+      "duration": "6 months",
+      "purpose": "Forms, chat, and campaign measurement.",
+      "type": "script",
+      "patterns": [
+        "hs-scripts.com",
+        "hs-analytics.net",
+        "js.hs-scripts.com",
+        "hs-banner.com"
+      ],
+      "cookies": [
+        {
+          "name": "hubspotutk",
+          "duration": "6 months",
+          "purpose": "Identifies the visitor."
+        },
+        {
+          "name": "__hssc",
+          "duration": "30 minutes",
+          "purpose": "Tracks the session."
+        },
+        {
+          "name": "__hssrc",
+          "duration": "Session",
+          "purpose": "Detects whether the visitor restarted the browser."
+        },
+        {
+          "name": "__hstc",
+          "duration": "6 months",
+          "purpose": "Links visits to the same user."
+        }
+      ]
+    },
+    {
+      "id": "intercom",
+      "name": "Intercom",
+      "provider": "Intercom, Inc.",
+      "category": "marketing",
+      "duration": "9 months",
+      "purpose": "Chat and messages, with visitor identification.",
+      "type": "script",
+      "patterns": [
+        "widget.intercom.io",
+        "js.intercomcdn.com"
+      ],
+      "cookies": [
+        {
+          "name": "intercom-id-*",
+          "duration": "9 months",
+          "purpose": "Anonymous visitor identifier."
+        },
+        {
+          "name": "intercom-session-*",
+          "duration": "1 week",
+          "purpose": "Chat session."
+        }
+      ]
+    },
+    {
+      "id": "microsoft-ads",
+      "name": "Microsoft Advertising",
+      "provider": "Microsoft Corporation",
+      "category": "marketing",
+      "duration": "13 months",
+      "purpose": "Measures Microsoft ad conversions.",
+      "type": "script",
+      "patterns": [
+        "bat.bing.com",
+        "uetq"
+      ],
+      "cookies": [
+        {
+          "name": "_uetsid",
+          "duration": "1 day",
+          "purpose": "Session identifier."
+        },
+        {
+          "name": "_uetvid",
+          "duration": "13 months",
+          "purpose": "Visitor identifier."
+        },
+        {
+          "name": "MUID",
+          "duration": "13 months",
+          "purpose": "Microsoft identifier."
+        }
+      ]
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "provider": "Meta Platforms Ireland Limited",
+      "category": "marketing",
+      "duration": "3 months",
+      "purpose": "Shows embedded Instagram content.",
+      "type": "iframe",
+      "patterns": [
+        "instagram.com/embed"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "provider": "Spotify AB",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows embedded audio players.",
+      "type": "iframe",
+      "patterns": [
+        "open.spotify.com/embed"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "recaptcha",
+      "name": "Google reCAPTCHA",
+      "provider": "Google Ireland Limited",
+      "category": "preferences",
+      "duration": "6 months",
+      "purpose": "Protects forms from spam. Ask for consent when it is not strictly necessary for the service the user requested.",
+      "type": "script",
+      "patterns": [
+        "google.com/recaptcha",
+        "gstatic.com/recaptcha"
+      ],
+      "cookies": [
+        {
+          "name": "_GRECAPTCHA",
+          "duration": "6 months",
+          "purpose": "Distinguishes automated requests."
+        }
+      ]
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "provider": "Stripe, Inc.",
+      "category": "necessary",
+      "duration": "Session",
+      "purpose": "Processes the payment requested by the user.",
+      "type": "script",
+      "patterns": [
+        "js.stripe.com"
+      ],
+      "cookies": [
+        {
+          "name": "__stripe_mid",
+          "duration": "1 year",
+          "purpose": "Payment fraud prevention."
+        },
+        {
+          "name": "__stripe_sid",
+          "duration": "30 minutes",
+          "purpose": "Payment session."
+        }
+      ]
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "provider": "PayPal Europe",
+      "category": "necessary",
+      "duration": "Session",
+      "purpose": "Processes the payment requested by the user.",
+      "type": "script",
+      "patterns": [
+        "www.paypal.com/sdk",
+        "paypalobjects.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "cloudflare-security",
+      "name": "Cloudflare",
+      "provider": "Cloudflare, Inc.",
+      "category": "necessary",
+      "duration": "30 minutes",
+      "purpose": "Protects the site from abusive traffic.",
+      "type": "cookie",
+      "patterns": [],
+      "cookies": [
+        {
+          "name": "__cf_bm",
+          "duration": "30 minutes",
+          "purpose": "Distinguishes automated traffic."
+        },
+        {
+          "name": "cf_clearance",
+          "duration": "30 minutes",
+          "purpose": "Confirms that the security check was passed."
+        }
+      ]
+    },
+    {
+      "id": "wordpress",
+      "name": "WordPress",
+      "provider": "Site",
+      "category": "necessary",
+      "duration": "Session or 1 year",
+      "purpose": "Private-area login, comments, and administration preferences.",
+      "type": "cookie",
+      "patterns": [],
+      "cookies": [
+        {
+          "name": "wordpress_logged_in_*",
+          "duration": "Session",
+          "purpose": "Keeps the user signed in."
+        },
+        {
+          "name": "wordpress_sec_*",
+          "duration": "Session",
+          "purpose": "Protects the private area."
+        },
+        {
+          "name": "wordpress_test_cookie",
+          "duration": "Session",
+          "purpose": "Checks that the browser accepts cookies."
+        },
+        {
+          "name": "wp-settings-*",
+          "duration": "1 year",
+          "purpose": "Administration interface preferences."
+        },
+        {
+          "name": "comment_author_*",
+          "duration": "1 year",
+          "purpose": "Remembers comment details."
+        }
+      ]
+    },
+    {
+      "id": "woocommerce",
+      "name": "WooCommerce",
+      "provider": "Site",
+      "category": "necessary",
+      "duration": "Session",
+      "purpose": "Cart and checkout requested by the user.",
+      "type": "cookie",
+      "patterns": [],
+      "cookies": [
+        {
+          "name": "woocommerce_cart_hash",
+          "duration": "Session",
+          "purpose": "Detects cart changes."
+        },
+        {
+          "name": "woocommerce_items_in_cart",
+          "duration": "Session",
+          "purpose": "Remembers that the cart contains products."
+        },
+        {
+          "name": "wp_woocommerce_session_*",
+          "duration": "2 days",
+          "purpose": "Keeps the store session."
+        }
+      ]
+    },
+    {
+      "id": "gdpr-consent",
+      "name": "Consent status",
+      "provider": "Site",
+      "category": "necessary",
+      "duration": "180 days",
+      "purpose": "Remembers the cookie choice.",
+      "type": "cookie",
+      "patterns": [],
+      "cookies": [
+        {
+          "name": "gdpr_consent_status",
+          "duration": "180 days",
+          "purpose": "Stores the allowed categories."
+        }
+      ]
+    },
+    {
+      "id": "mixpanel",
+      "name": "Mixpanel",
+      "provider": "Mixpanel, Inc.",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Measures visits, traffic sources, and how the site is used.",
+      "type": "script",
+      "patterns": [
+        "cdn.mxpnl.com",
+        "mixpanel.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "amplitude",
+      "name": "Amplitude",
+      "provider": "Amplitude, Inc.",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Measures visits, traffic sources, and how the site is used.",
+      "type": "script",
+      "patterns": [
+        "cdn.amplitude.com",
+        "amplitude.com"
+      ],
+      "cookies": [
+        {
+          "name": "amplitude_id_*",
+          "duration": "1 year",
+          "purpose": "Identifies the visitor."
+        }
+      ]
+    },
+    {
+      "id": "heap",
+      "name": "Heap",
+      "provider": "Heap Inc.",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Records in aggregate how the site is used.",
+      "type": "script",
+      "patterns": [
+        "heapanalytics.com",
+        "cdn.heapanalytics.com"
+      ],
+      "cookies": [
+        {
+          "name": "_hp2_id",
+          "duration": "1 year",
+          "purpose": "Identifies the visitor."
+        }
+      ]
+    },
+    {
+      "id": "posthog",
+      "name": "PostHog",
+      "provider": "PostHog, Inc.",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Measures visits, traffic sources, and how the site is used.",
+      "type": "script",
+      "patterns": [
+        "posthog.com",
+        "i.posthog.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "snowplow",
+      "name": "Snowplow",
+      "provider": "Snowplow Analytics Limited",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Measures visits, traffic sources, and how the site is used.",
+      "type": "script",
+      "patterns": [
+        "snowplowanalytics.com",
+        "sp.snowplow"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "simple-analytics",
+      "name": "Simple Analytics",
+      "provider": "Simple Analytics",
+      "category": "analytics",
+      "duration": "Session",
+      "purpose": "Measures visits, traffic sources, and how the site is used.",
+      "type": "script",
+      "patterns": [
+        "simpleanalyticscdn.com",
+        "scripts.simpleanalyticscdn.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "umami",
+      "name": "Umami",
+      "provider": "Umami Software",
+      "category": "analytics",
+      "duration": "Session",
+      "purpose": "Measures visits, traffic sources, and how the site is used.",
+      "type": "script",
+      "patterns": [
+        "umami.is",
+        "cloud.umami.is"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "goatcounter",
+      "name": "GoatCounter",
+      "provider": "GoatCounter",
+      "category": "analytics",
+      "duration": "Session",
+      "purpose": "Measures visits, traffic sources, and how the site is used.",
+      "type": "script",
+      "patterns": [
+        "gc.zgo.at",
+        "goatcounter.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "clicky",
+      "name": "Clicky",
+      "provider": "Roxr Software Ltd",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Measures visits, traffic sources, and how the site is used.",
+      "type": "script",
+      "patterns": [
+        "static.getclicky.com",
+        "in.getclicky.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "statcounter",
+      "name": "Statcounter",
+      "provider": "Statcounter",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Measures visits, traffic sources, and how the site is used.",
+      "type": "script",
+      "patterns": [
+        "statcounter.com",
+        "c.statcounter.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "yandex-metrica",
+      "name": "Yandex Metrica",
+      "provider": "Yandex LLC",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Measures visits, traffic sources, and how the site is used.",
+      "type": "script",
+      "patterns": [
+        "mc.yandex.ru",
+        "mc.yandex.com"
+      ],
+      "cookies": [
+        {
+          "name": "_ym_uid",
+          "duration": "1 year",
+          "purpose": "Identifies the visitor."
+        },
+        {
+          "name": "_ym_d",
+          "duration": "1 year",
+          "purpose": "Keeps the session state."
+        },
+        {
+          "name": "_ym_isad",
+          "duration": "2 days",
+          "purpose": "Identifies the browser for advertising."
+        }
+      ]
+    },
+    {
+      "id": "baidu-analytics",
+      "name": "Baidu Analytics",
+      "provider": "Baidu Inc.",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Measures visits, traffic sources, and how the site is used.",
+      "type": "script",
+      "patterns": [
+        "hm.baidu.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "adobe-analytics",
+      "name": "Adobe Analytics",
+      "provider": "Adobe Inc.",
+      "category": "analytics",
+      "duration": "2 years",
+      "purpose": "Measures visits, traffic sources, and how the site is used.",
+      "type": "script",
+      "patterns": [
+        "omtrdc.net",
+        "2o7.net",
+        "demdex.net"
+      ],
+      "cookies": [
+        {
+          "name": "s_cc",
+          "duration": "Session",
+          "purpose": "Keeps the session state."
+        },
+        {
+          "name": "s_sq",
+          "duration": "Session",
+          "purpose": "Keeps the session state."
+        }
+      ]
+    },
+    {
+      "id": "quantcast",
+      "name": "Quantcast",
+      "provider": "Quantcast Corporation",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Measures conversions and can personalize ads.",
+      "type": "script",
+      "patterns": [
+        "quantserve.com",
+        "secure.quantserve.com"
+      ],
+      "cookies": [
+        {
+          "name": "__qca",
+          "duration": "1 year",
+          "purpose": "Identifies the browser for advertising."
+        }
+      ]
+    },
+    {
+      "id": "chartbeat",
+      "name": "Chartbeat",
+      "provider": "Chartbeat, Inc.",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Records in aggregate how the site is used.",
+      "type": "script",
+      "patterns": [
+        "static.chartbeat.com",
+        "chartbeat.com"
+      ],
+      "cookies": [
+        {
+          "name": "_cb",
+          "duration": "1 year",
+          "purpose": "Identifies the visitor."
+        }
+      ]
+    },
+    {
+      "id": "parsely",
+      "name": "Parse.ly",
+      "provider": "Parse.ly, Inc.",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Records in aggregate how the site is used.",
+      "type": "script",
+      "patterns": [
+        "cdn.parsely.com",
+        "parsely.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "new-relic",
+      "name": "New Relic",
+      "provider": "New Relic, Inc.",
+      "category": "analytics",
+      "duration": "Session",
+      "purpose": "Reports browser performance.",
+      "type": "script",
+      "patterns": [
+        "js-agent.newrelic.com",
+        "bam.nr-data.net"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "provider": "Functional Software, Inc.",
+      "category": "analytics",
+      "duration": "Session",
+      "purpose": "Reports JavaScript errors.",
+      "type": "script",
+      "patterns": [
+        "browser.sentry-cdn.com",
+        "sentry.io"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "logrocket",
+      "name": "LogRocket",
+      "provider": "LogRocket, Inc.",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Records in aggregate how the site is used.",
+      "type": "script",
+      "patterns": [
+        "cdn.logrocket.io",
+        "logrocket.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "fullstory",
+      "name": "FullStory",
+      "provider": "FullStory, Inc.",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Records in aggregate how the site is used.",
+      "type": "script",
+      "patterns": [
+        "fullstory.com",
+        "edge.fullstory.com"
+      ],
+      "cookies": [
+        {
+          "name": "fs_uid",
+          "duration": "1 year",
+          "purpose": "Identifies the visitor."
+        }
+      ]
+    },
+    {
+      "id": "mouseflow",
+      "name": "Mouseflow",
+      "provider": "Mouseflow ApS",
+      "category": "analytics",
+      "duration": "90 days",
+      "purpose": "Records in aggregate how the site is used.",
+      "type": "script",
+      "patterns": [
+        "cdn.mouseflow.com",
+        "mouseflow.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "lucky-orange",
+      "name": "Lucky Orange",
+      "provider": "Lucky Orange LLC",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Records in aggregate how the site is used.",
+      "type": "script",
+      "patterns": [
+        "luckyorange.com",
+        "cdn.luckyorange.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "crazy-egg",
+      "name": "Crazy Egg",
+      "provider": "Crazy Egg, Inc.",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Records in aggregate how the site is used.",
+      "type": "script",
+      "patterns": [
+        "script.crazyegg.com",
+        "crazyegg.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "inspectlet",
+      "name": "Inspectlet",
+      "provider": "Inspectlet",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Records in aggregate how the site is used.",
+      "type": "script",
+      "patterns": [
+        "cdn.inspectlet.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "smartlook",
+      "name": "Smartlook",
+      "provider": "Smartlook s.r.o.",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Records in aggregate how the site is used.",
+      "type": "script",
+      "patterns": [
+        "smartlook.com",
+        "web-sdk.smartlook.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "contentsquare",
+      "name": "Contentsquare",
+      "provider": "Contentsquare",
+      "category": "analytics",
+      "duration": "13 months",
+      "purpose": "Records in aggregate how the site is used.",
+      "type": "script",
+      "patterns": [
+        "contentsquare.net",
+        "t.contentsquare.net"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "segment",
+      "name": "Segment",
+      "provider": "Twilio Ireland Limited",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Routes tags to statistics and marketing tools.",
+      "type": "script",
+      "patterns": [
+        "cdn.segment.com",
+        "api.segment.io"
+      ],
+      "cookies": [
+        {
+          "name": "ajs_anonymous_id",
+          "duration": "1 year",
+          "purpose": "Identifies the visitor."
+        },
+        {
+          "name": "ajs_user_id",
+          "duration": "1 year",
+          "purpose": "Identifies the visitor."
+        }
+      ]
+    },
+    {
+      "id": "tealium",
+      "name": "Tealium",
+      "provider": "Tealium Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Routes tags to statistics and marketing tools.",
+      "type": "script",
+      "patterns": [
+        "tags.tiqcdn.com",
+        "tealiumiq.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "rudderstack",
+      "name": "RudderStack",
+      "provider": "RudderStack, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Routes tags to statistics and marketing tools.",
+      "type": "script",
+      "patterns": [
+        "cdn.rudderlabs.com",
+        "rudderstack.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "mparticle",
+      "name": "mParticle",
+      "provider": "mParticle, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Routes tags to statistics and marketing tools.",
+      "type": "script",
+      "patterns": [
+        "jssdkcdns.mparticle.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "optimizely",
+      "name": "Optimizely",
+      "provider": "Optimizely, Inc.",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Runs an A/B test and measures which version is used.",
+      "type": "script",
+      "patterns": [
+        "cdn.optimizely.com",
+        "optimizely.com"
+      ],
+      "cookies": [
+        {
+          "name": "optimizelyEndUserId",
+          "duration": "1 year",
+          "purpose": "Identifies the visitor."
+        }
+      ]
+    },
+    {
+      "id": "vwo",
+      "name": "VWO",
+      "provider": "Wingify",
+      "category": "analytics",
+      "duration": "1 year",
+      "purpose": "Runs an A/B test and measures which version is used.",
+      "type": "script",
+      "patterns": [
+        "dev.visualwebsiteoptimizer.com",
+        "visualwebsiteoptimizer.com"
+      ],
+      "cookies": [
+        {
+          "name": "_vwo_uuid",
+          "duration": "1 year",
+          "purpose": "Identifies the visitor."
+        }
+      ]
+    },
+    {
+      "id": "ab-tasty",
+      "name": "AB Tasty",
+      "provider": "AB Tasty",
+      "category": "analytics",
+      "duration": "13 months",
+      "purpose": "Runs an A/B test and measures which version is used.",
+      "type": "script",
+      "patterns": [
+        "try.abtasty.com",
+        "abtasty.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "criteo",
+      "name": "Criteo",
+      "provider": "Criteo SA",
+      "category": "marketing",
+      "duration": "13 months",
+      "purpose": "Measures conversions and can personalize ads.",
+      "type": "script",
+      "patterns": [
+        "static.criteo.net",
+        "criteo.com"
+      ],
+      "cookies": [
+        {
+          "name": "cto_bundle",
+          "duration": "13 months",
+          "purpose": "Identifies the browser for advertising."
+        }
+      ]
+    },
+    {
+      "id": "adroll",
+      "name": "AdRoll",
+      "provider": "NextRoll, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Measures conversions and can personalize ads.",
+      "type": "script",
+      "patterns": [
+        "s.adroll.com",
+        "d.adroll.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "taboola",
+      "name": "Taboola",
+      "provider": "Taboola, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows advertising recommendations.",
+      "type": "script",
+      "patterns": [
+        "cdn.taboola.com",
+        "trc.taboola.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "outbrain",
+      "name": "Outbrain",
+      "provider": "Outbrain Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows advertising recommendations.",
+      "type": "script",
+      "patterns": [
+        "widgets.outbrain.com",
+        "outbrain.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "amazon-ads",
+      "name": "Amazon Ads",
+      "provider": "Amazon.com, Inc.",
+      "category": "marketing",
+      "duration": "13 months",
+      "purpose": "Measures conversions and can personalize ads.",
+      "type": "script",
+      "patterns": [
+        "amazon-adsystem.com",
+        "fls-na.amazon-adsystem.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "reddit-pixel",
+      "name": "Reddit Pixel",
+      "provider": "Reddit, Inc.",
+      "category": "marketing",
+      "duration": "90 days",
+      "purpose": "Measures conversions and can personalize ads.",
+      "type": "script",
+      "patterns": [
+        "alb.reddit.com",
+        "redditstatic.com"
+      ],
+      "cookies": [
+        {
+          "name": "_rdt_uuid",
+          "duration": "90 days",
+          "purpose": "Identifies the browser for advertising."
+        }
+      ]
+    },
+    {
+      "id": "snap-pixel",
+      "name": "Snap Pixel",
+      "provider": "Snap Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Measures conversions and can personalize ads.",
+      "type": "script",
+      "patterns": [
+        "sc-static.net",
+        "tr.snapchat.com"
+      ],
+      "cookies": [
+        {
+          "name": "_scid",
+          "duration": "1 year",
+          "purpose": "Identifies the browser for advertising."
+        }
+      ]
+    },
+    {
+      "id": "quora-pixel",
+      "name": "Quora Pixel",
+      "provider": "Quora, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Measures conversions and can personalize ads.",
+      "type": "script",
+      "patterns": [
+        "a.quora.com",
+        "q.quora.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "trade-desk",
+      "name": "The Trade Desk",
+      "provider": "The Trade Desk, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Measures conversions and can personalize ads.",
+      "type": "script",
+      "patterns": [
+        "js.adsrvr.org",
+        "adsrvr.org"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "adform",
+      "name": "Adform",
+      "provider": "Adform A/S",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Measures conversions and can personalize ads.",
+      "type": "script",
+      "patterns": [
+        "track.adform.net",
+        "adform.net"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "mgid",
+      "name": "MGID",
+      "provider": "MGID Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows advertising recommendations.",
+      "type": "script",
+      "patterns": [
+        "jsc.mgid.com",
+        "servicer.mgid.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "revcontent",
+      "name": "Revcontent",
+      "provider": "Revcontent, LLC",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows advertising recommendations.",
+      "type": "script",
+      "patterns": [
+        "labs-cdn.revcontent.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "sharethrough",
+      "name": "Sharethrough",
+      "provider": "Sharethrough Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows advertising recommendations.",
+      "type": "script",
+      "patterns": [
+        "native.sharethrough.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "facebook-embed",
+      "name": "Facebook embed",
+      "provider": "Meta Platforms Ireland Limited",
+      "category": "marketing",
+      "duration": "Session",
+      "purpose": "Shows embedded social content.",
+      "type": "script",
+      "patterns": [
+        "facebook.com/plugins"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "tiktok-embed",
+      "name": "TikTok embed",
+      "provider": "TikTok Technology Limited",
+      "category": "marketing",
+      "duration": "Session",
+      "purpose": "Shows embedded videos and can track viewing.",
+      "type": "script",
+      "patterns": [
+        "tiktok.com/embed"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "pinterest-embed",
+      "name": "Pinterest embed",
+      "provider": "Pinterest Europe Ltd.",
+      "category": "marketing",
+      "duration": "Session",
+      "purpose": "Shows embedded social content.",
+      "type": "script",
+      "patterns": [
+        "assets.pinterest.com/js/pinit",
+        "widgets.pinterest.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "discord-widget",
+      "name": "Discord widget",
+      "provider": "Discord Inc.",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Shows embedded social content.",
+      "type": "script",
+      "patterns": [
+        "discord.com/widget",
+        "discordapp.com/widget"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "telegram-widget",
+      "name": "Telegram widget",
+      "provider": "Telegram FZ-LLC",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Shows embedded social content.",
+      "type": "script",
+      "patterns": [
+        "telegram.org/js/telegram-widget"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "wistia",
+      "name": "Wistia",
+      "provider": "Wistia, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Hosts a video and can track viewing.",
+      "type": "script",
+      "patterns": [
+        "fast.wistia.com",
+        "fast.wistia.net"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "dailymotion",
+      "name": "Dailymotion",
+      "provider": "Dailymotion",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows embedded videos and can track viewing.",
+      "type": "script",
+      "patterns": [
+        "geo.dailymotion.com",
+        "dailymotion.com/embed"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "provider": "Twitch Interactive, Inc.",
+      "category": "marketing",
+      "duration": "Session",
+      "purpose": "Shows embedded videos and can track viewing.",
+      "type": "script",
+      "patterns": [
+        "player.twitch.tv",
+        "embed.twitch.tv"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "loom",
+      "name": "Loom",
+      "provider": "Loom, Inc.",
+      "category": "marketing",
+      "duration": "Session",
+      "purpose": "Hosts a video and can track viewing.",
+      "type": "script",
+      "patterns": [
+        "loom.com/embed",
+        "www.loom.com/embed"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "jwplayer",
+      "name": "JW Player",
+      "provider": "LongTail Ad Solutions, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Hosts a video and can track viewing.",
+      "type": "script",
+      "patterns": [
+        "cdn.jwplayer.com",
+        "ssl.p.jwpcdn.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "soundcloud",
+      "name": "SoundCloud",
+      "provider": "SoundCloud Global Limited",
+      "category": "marketing",
+      "duration": "Session",
+      "purpose": "Plays embedded audio and can track listening.",
+      "type": "script",
+      "patterns": [
+        "w.soundcloud.com",
+        "api.soundcloud.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "libsyn",
+      "name": "Libsyn",
+      "provider": "Liberated Syndication Inc.",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Plays embedded audio and can track listening.",
+      "type": "script",
+      "patterns": [
+        "assets.libsyn.com",
+        "html5-player.libsyn.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "buzzsprout",
+      "name": "Buzzsprout",
+      "provider": "Buzzsprout",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Plays embedded audio and can track listening.",
+      "type": "script",
+      "patterns": [
+        "www.buzzsprout.com",
+        "buzzsprout.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "captivate",
+      "name": "Captivate",
+      "provider": "Captivate.fm",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Plays embedded audio and can track listening.",
+      "type": "script",
+      "patterns": [
+        "player.captivate.fm",
+        "assets.captivate.fm"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "transistor",
+      "name": "Transistor",
+      "provider": "Transistor.fm",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Plays embedded audio and can track listening.",
+      "type": "script",
+      "patterns": [
+        "share.transistor.fm"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "simplecast",
+      "name": "Simplecast",
+      "provider": "Simplecast",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Plays embedded audio and can track listening.",
+      "type": "script",
+      "patterns": [
+        "player.simplecast.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "acast",
+      "name": "Acast",
+      "provider": "Acast AB",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Plays embedded audio and can track listening.",
+      "type": "script",
+      "patterns": [
+        "embed.acast.com",
+        "play.acast.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "crisp",
+      "name": "Crisp",
+      "provider": "Crisp IM SARL",
+      "category": "preferences",
+      "duration": "6 months",
+      "purpose": "Shows a chat widget and can identify the visitor.",
+      "type": "script",
+      "patterns": [
+        "client.crisp.chat",
+        "crisp.chat"
+      ],
+      "cookies": [
+        {
+          "name": "crisp-client",
+          "duration": "6 months",
+          "purpose": "Identifies the visitor."
+        }
+      ]
+    },
+    {
+      "id": "tawk",
+      "name": "Tawk.to",
+      "provider": "Tawk.to",
+      "category": "preferences",
+      "duration": "6 months",
+      "purpose": "Shows a chat widget and can identify the visitor.",
+      "type": "script",
+      "patterns": [
+        "embed.tawk.to",
+        "va.tawk.to"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "zendesk",
+      "name": "Zendesk",
+      "provider": "Zendesk, Inc.",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Shows a chat widget and can identify the visitor.",
+      "type": "script",
+      "patterns": [
+        "static.zdassets.com",
+        "ekr.zdassets.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "drift",
+      "name": "Drift",
+      "provider": "Salesloft, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows a chat widget and can identify the visitor.",
+      "type": "script",
+      "patterns": [
+        "js.driftt.com",
+        "js.drift.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "livechat",
+      "name": "LiveChat",
+      "provider": "LiveChat, Inc.",
+      "category": "preferences",
+      "duration": "1 year",
+      "purpose": "Shows a chat widget and can identify the visitor.",
+      "type": "script",
+      "patterns": [
+        "cdn.livechatinc.com",
+        "secure.livechatinc.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "tidio",
+      "name": "Tidio",
+      "provider": "Tidio LLC",
+      "category": "preferences",
+      "duration": "1 year",
+      "purpose": "Shows a chat widget and can identify the visitor.",
+      "type": "script",
+      "patterns": [
+        "code.tidio.co",
+        "widget.tidiochat.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "freshchat",
+      "name": "Freshchat",
+      "provider": "Freshworks, Inc.",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Shows a chat widget and can identify the visitor.",
+      "type": "script",
+      "patterns": [
+        "wchat.freshchat.com",
+        "fw-cdn.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "gorgias",
+      "name": "Gorgias",
+      "provider": "Gorgias Inc.",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Shows a chat widget and can identify the visitor.",
+      "type": "script",
+      "patterns": [
+        "config.gorgias.chat",
+        "gorgias.chat"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "smartsupp",
+      "name": "Smartsupp",
+      "provider": "Smartsupp.com, s.r.o.",
+      "category": "preferences",
+      "duration": "6 months",
+      "purpose": "Shows a chat widget and can identify the visitor.",
+      "type": "script",
+      "patterns": [
+        "www.smartsuppchat.com",
+        "smartsuppchat.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "jivochat",
+      "name": "JivoChat",
+      "provider": "JivoSite Inc.",
+      "category": "preferences",
+      "duration": "1 year",
+      "purpose": "Shows a chat widget and can identify the visitor.",
+      "type": "script",
+      "patterns": [
+        "code.jivosite.com",
+        "code.jivo.ru"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "chatra",
+      "name": "Chatra",
+      "provider": "Chatra",
+      "category": "preferences",
+      "duration": "1 year",
+      "purpose": "Shows a chat widget and can identify the visitor.",
+      "type": "script",
+      "patterns": [
+        "call.chatra.io",
+        "chatra.io"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "userlike",
+      "name": "Userlike",
+      "provider": "Userlike UG",
+      "category": "preferences",
+      "duration": "1 year",
+      "purpose": "Shows a chat widget and can identify the visitor.",
+      "type": "script",
+      "patterns": [
+        "userlike.com",
+        "userlike-cdn-widgets.s3-eu-west-1.amazonaws.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "mailerlite",
+      "name": "MailerLite",
+      "provider": "MailerLite Limited",
+      "category": "marketing",
+      "duration": "2 years",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "groot.mailerlite.com",
+        "assets.mailerlite.com",
+        "mailerlite.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "mailchimp",
+      "name": "Mailchimp",
+      "provider": "The Rocket Science Group LLC",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "list-manage.com",
+        "chimpstatic.com",
+        "downloads.mailchimp.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "brevo",
+      "name": "Brevo",
+      "provider": "Brevo",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "sibautomation.com",
+        "sibforms.com",
+        "cdn.brevo.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "klaviyo",
+      "name": "Klaviyo",
+      "provider": "Klaviyo, Inc.",
+      "category": "marketing",
+      "duration": "2 years",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "static.klaviyo.com",
+        "a.klaviyo.com"
+      ],
+      "cookies": [
+        {
+          "name": "__kla_id",
+          "duration": "2 years",
+          "purpose": "Identifies the visitor."
+        }
+      ]
+    },
+    {
+      "id": "activecampaign",
+      "name": "ActiveCampaign",
+      "provider": "ActiveCampaign, LLC",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "trackcmp.net",
+        "activehosted.com",
+        "diffuser-cdn.app-us1.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "convertkit",
+      "name": "Kit",
+      "provider": "ConvertKit LLC",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "f.convertkit.com",
+        "convertkit.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "getresponse",
+      "name": "GetResponse",
+      "provider": "GetResponse S.A.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "app.getresponse.com",
+        "gr-wcon.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "aweber",
+      "name": "AWeber",
+      "provider": "AWeber Communications",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "forms.aweber.com",
+        "hosted.aweber.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "campaign-monitor",
+      "name": "Campaign Monitor",
+      "provider": "Campaign Monitor",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "createsend.com",
+        "cform.createsend.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "drip",
+      "name": "Drip",
+      "provider": "Drip",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "tag.getdrip.com",
+        "dc.getdrip.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "customer-io",
+      "name": "Customer.io",
+      "provider": "Peaberry Software, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "track.customer.io",
+        "customer.io"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "omnisend",
+      "name": "Omnisend",
+      "provider": "Omnisend",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "omnisnippet1.com",
+        "omnisend.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "constant-contact",
+      "name": "Constant Contact",
+      "provider": "Constant Contact, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "static.ctctcdn.com",
+        "constantcontact.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "moosend",
+      "name": "Moosend",
+      "provider": "Moosend Ltd",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "cdn.moosend.com",
+        "moosend.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "flodesk",
+      "name": "Flodesk",
+      "provider": "Flodesk",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Sends newsletter signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "assets.flodesk.com",
+        "flodesk.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "privy",
+      "name": "Privy",
+      "provider": "Privy",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Collects popup signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "widget.privy.com",
+        "privy.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "optinmonster",
+      "name": "OptinMonster",
+      "provider": "Retyp, LLC",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Collects popup signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "a.omappapi.com",
+        "optinmonster.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "sumo",
+      "name": "Sumo",
+      "provider": "Sumo Group Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Collects popup signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "load.sumo.com",
+        "sumo.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "wisepops",
+      "name": "Wisepops",
+      "provider": "Wisepops",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Collects popup signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "loader.wisepops.com",
+        "wisepops.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "justuno",
+      "name": "Justuno",
+      "provider": "Justuno, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Collects popup signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "cdn.justuno.com",
+        "justuno.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "sleeknote",
+      "name": "Sleeknote",
+      "provider": "Sleeknote",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Collects popup signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "sleeknotecustomerscripts.sleeknote.com",
+        "sleeknote.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "hellobar",
+      "name": "Hello Bar",
+      "provider": "Crazy Egg, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Collects popup signups and can measure campaigns.",
+      "type": "script",
+      "patterns": [
+        "my.hellobar.com",
+        "hellobar.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "onesignal",
+      "name": "OneSignal",
+      "provider": "OneSignal, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Delivers push notifications.",
+      "type": "script",
+      "patterns": [
+        "cdn.onesignal.com",
+        "onesignal.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "pushengage",
+      "name": "PushEngage",
+      "provider": "PushEngage",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Delivers push notifications.",
+      "type": "script",
+      "patterns": [
+        "clientcdn.pushengage.com",
+        "pushengage.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "pushwoosh",
+      "name": "Pushwoosh",
+      "provider": "Pushwoosh Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Delivers push notifications.",
+      "type": "script",
+      "patterns": [
+        "cdn.pushwoosh.com",
+        "pushwoosh.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "algolia",
+      "name": "Algolia",
+      "provider": "Algolia, Inc.",
+      "category": "preferences",
+      "duration": "6 months",
+      "purpose": "Searches the site and can remember the query.",
+      "type": "script",
+      "patterns": [
+        "insights.algolia.io",
+        "cdn.algolia.net",
+        "algolianet.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "swiftype",
+      "name": "Swiftype",
+      "provider": "Elasticsearch, Inc.",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Searches the site and can remember the query.",
+      "type": "script",
+      "patterns": [
+        "s.swiftypecdn.com",
+        "swiftype.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "addsearch",
+      "name": "AddSearch",
+      "provider": "AddSearch Oy",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Searches the site and can remember the query.",
+      "type": "script",
+      "patterns": [
+        "cdn.addsearch.com",
+        "addsearch.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "calendly",
+      "name": "Calendly",
+      "provider": "Calendly LLC",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Books an appointment.",
+      "type": "script",
+      "patterns": [
+        "assets.calendly.com",
+        "calendly.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "cal-com",
+      "name": "Cal.com",
+      "provider": "Cal.com, Inc.",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Books an appointment.",
+      "type": "script",
+      "patterns": [
+        "app.cal.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "acuity",
+      "name": "Acuity Scheduling",
+      "provider": "Squarespace, Inc.",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Books an appointment.",
+      "type": "script",
+      "patterns": [
+        "embed.acuityscheduling.com",
+        "acuityscheduling.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "simplybook",
+      "name": "SimplyBook.me",
+      "provider": "SimplyBook.me",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Books an appointment.",
+      "type": "script",
+      "patterns": [
+        "simplybook.me"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "typeform",
+      "name": "Typeform",
+      "provider": "Typeform S.L.",
+      "category": "preferences",
+      "duration": "6 months",
+      "purpose": "Shows a form hosted by a third party.",
+      "type": "script",
+      "patterns": [
+        "embed.typeform.com",
+        "typeform.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "jotform",
+      "name": "Jotform",
+      "provider": "Jotform Inc.",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Shows a form hosted by a third party.",
+      "type": "script",
+      "patterns": [
+        "form.jotform.com",
+        "cdn.jotform.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "tally",
+      "name": "Tally",
+      "provider": "Tally",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Shows a form hosted by a third party.",
+      "type": "script",
+      "patterns": [
+        "tally.so"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "paperform",
+      "name": "Paperform",
+      "provider": "Paperform",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Shows a form hosted by a third party.",
+      "type": "script",
+      "patterns": [
+        "paperform.co"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "wufoo",
+      "name": "Wufoo",
+      "provider": "SurveyMonkey",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Shows a form hosted by a third party.",
+      "type": "script",
+      "patterns": [
+        "wufoo.com",
+        "secure.wufoo.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "provider": "Zoom Video Communications, Inc.",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Shows embedded videos and can track viewing.",
+      "type": "script",
+      "patterns": [
+        "source.zoom.us",
+        "zoom.us/wc"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "demio",
+      "name": "Demio",
+      "provider": "Demio",
+      "category": "marketing",
+      "duration": "Session",
+      "purpose": "Shows embedded videos and can track viewing.",
+      "type": "script",
+      "patterns": [
+        "embed.demio.com",
+        "event.demio.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "trustpilot",
+      "name": "Trustpilot",
+      "provider": "Trustpilot A/S",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows product reviews and can track the visitor.",
+      "type": "script",
+      "patterns": [
+        "widget.trustpilot.com",
+        "invitejs.trustpilot.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "yotpo",
+      "name": "Yotpo",
+      "provider": "Yotpo Ltd",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows product reviews and can track the visitor.",
+      "type": "script",
+      "patterns": [
+        "staticw2.yotpo.com",
+        "yotpo.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "judge-me",
+      "name": "Judge.me",
+      "provider": "Judge.me",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Shows product reviews and can track the visitor.",
+      "type": "script",
+      "patterns": [
+        "cdn.judge.me",
+        "judge.me"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "reviews-io",
+      "name": "Reviews.io",
+      "provider": "Reviews.io",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows product reviews and can track the visitor.",
+      "type": "script",
+      "patterns": [
+        "widget.reviews.io",
+        "reviews.io"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "trusted-shops",
+      "name": "Trusted Shops",
+      "provider": "Trusted Shops GmbH",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows product reviews and can track the visitor.",
+      "type": "script",
+      "patterns": [
+        "widgets.trustedshops.com",
+        "trustedshops.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "feefo",
+      "name": "Feefo",
+      "provider": "Feefo Holdings Ltd",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows product reviews and can track the visitor.",
+      "type": "script",
+      "patterns": [
+        "api.feefo.com",
+        "feefo.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "disqus",
+      "name": "Disqus",
+      "provider": "Disqus, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows embedded social content.",
+      "type": "script",
+      "patterns": [
+        "disqus.com",
+        "c.disquscdn.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "hyvor-talk",
+      "name": "Hyvor Talk",
+      "provider": "Hyvor",
+      "category": "preferences",
+      "duration": "1 year",
+      "purpose": "Shows embedded social content.",
+      "type": "script",
+      "patterns": [
+        "talk.hyvor.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "mapbox",
+      "name": "Mapbox",
+      "provider": "Mapbox, Inc.",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Shows embedded maps and can set third-party cookies.",
+      "type": "script",
+      "patterns": [
+        "api.mapbox.com",
+        "events.mapbox.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "hcaptcha",
+      "name": "hCaptcha",
+      "provider": "Intuition Machines, Inc.",
+      "category": "preferences",
+      "duration": "6 months",
+      "purpose": "Protects forms from spam. Ask for consent when it is not strictly necessary for the service the user requested.",
+      "type": "script",
+      "patterns": [
+        "hcaptcha.com",
+        "js.hcaptcha.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "cloudflare-turnstile",
+      "name": "Cloudflare Turnstile",
+      "provider": "Cloudflare, Inc.",
+      "category": "preferences",
+      "duration": "Session",
+      "purpose": "Protects forms from spam. Ask for consent when it is not strictly necessary for the service the user requested.",
+      "type": "script",
+      "patterns": [
+        "challenges.cloudflare.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "klarna",
+      "name": "Klarna",
+      "provider": "Klarna Bank AB",
+      "category": "necessary",
+      "duration": "Session",
+      "purpose": "Processes the payment requested by the user.",
+      "type": "script",
+      "patterns": [
+        "js.klarna.com",
+        "x.klarnacdn.net"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "mollie",
+      "name": "Mollie",
+      "provider": "Mollie B.V.",
+      "category": "necessary",
+      "duration": "Session",
+      "purpose": "Processes the payment requested by the user.",
+      "type": "script",
+      "patterns": [
+        "js.mollie.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "adyen",
+      "name": "Adyen",
+      "provider": "Adyen N.V.",
+      "category": "necessary",
+      "duration": "Session",
+      "purpose": "Processes the payment requested by the user.",
+      "type": "script",
+      "patterns": [
+        "checkoutshopper-live.adyen.com",
+        "checkoutshopper-test.adyen.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "square",
+      "name": "Square",
+      "provider": "Block, Inc.",
+      "category": "necessary",
+      "duration": "Session",
+      "purpose": "Processes the payment requested by the user.",
+      "type": "script",
+      "patterns": [
+        "js.squareup.com",
+        "web.squarecdn.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "braintree",
+      "name": "Braintree",
+      "provider": "PayPal, Inc.",
+      "category": "necessary",
+      "duration": "Session",
+      "purpose": "Processes the payment requested by the user.",
+      "type": "script",
+      "patterns": [
+        "js.braintreegateway.com",
+        "assets.braintreegateway.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "shopify-widget",
+      "name": "Shopify widget",
+      "provider": "Shopify Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Shows a shop widget and can measure visits.",
+      "type": "script",
+      "patterns": [
+        "cdn.shopify.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "awin",
+      "name": "Awin",
+      "provider": "Awin AG",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Measures affiliate referrals.",
+      "type": "script",
+      "patterns": [
+        "www.dwin1.com",
+        "awin1.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "shareasale",
+      "name": "ShareASale",
+      "provider": "Awin AG",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Measures affiliate referrals.",
+      "type": "script",
+      "patterns": [
+        "shareasale.com",
+        "static.shareasale.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "impact",
+      "name": "Impact",
+      "provider": "Impact Tech, Inc.",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Measures affiliate referrals.",
+      "type": "script",
+      "patterns": [
+        "d.impactradius-event.com",
+        "impactradius-event.com"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "cj-affiliate",
+      "name": "CJ Affiliate",
+      "provider": "Commission Junction LLC",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Measures affiliate referrals.",
+      "type": "script",
+      "patterns": [
+        "emjcd.com",
+        "anrdoezrs.net"
+      ],
+      "cookies": []
+    },
+    {
+      "id": "tradedoubler",
+      "name": "Tradedoubler",
+      "provider": "Tradedoubler AB",
+      "category": "marketing",
+      "duration": "1 year",
+      "purpose": "Measures affiliate referrals.",
+      "type": "script",
+      "patterns": [
+        "tradedoubler.com",
+        "sdk.tradedoubler.com"
+      ],
+      "cookies": []
+    }
+  ]
+}
